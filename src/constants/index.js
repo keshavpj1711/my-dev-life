@@ -225,20 +225,20 @@ const projects = [
     bgColor: null,
   },
   {
-    imgPath: "/images/project3.png",
-    title: "GlyphGrab — Emoji Picker",
-    description: "Lightweight, cross-platform emoji picker built for quick keyboard-driven emoji access, without ever leaving the keyboard.",
-    techBadges: ["Python", "Qt"],
-    githubUrl: "https://github.com/keshavpj1711/GlyphGrab",
-    bgColor: "#ffe7eb",
-  },
-  {
     imgPath: "/images/project2.png",
     title: "Web Server Automation (IaC)",
     description: "Automated AWS infrastructure deployment using Pulumi — custom VPC, subnets, routing, EC2 provisioning, and SSH key management in modular Python.",
     techBadges: ["Pulumi", "Python", "AWS"],
     githubUrl: "https://github.com/keshavpj1711/iac-webserver-automation",
     bgColor: "#027ecd",
+  },
+  {
+    imgPath: "/images/project3.png",
+    title: "GlyphGrab — Emoji Picker",
+    description: "Lightweight, cross-platform emoji picker built for quick keyboard-driven emoji access, without ever leaving the keyboard.",
+    techBadges: ["Python", "Qt"],
+    githubUrl: "https://github.com/keshavpj1711/GlyphGrab",
+    bgColor: "#ffe7eb",
   },
 ];
 
