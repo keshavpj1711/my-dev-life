@@ -3,7 +3,7 @@ import { navLinks } from "../constants";
 const footerSocials = [
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/keshavpj1711",
+    url: "https://www.linkedin.com/in/nightfury1711",
     imgPath: "/images/linkedin.png",
   },
   {
