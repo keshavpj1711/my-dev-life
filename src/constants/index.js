@@ -198,6 +198,18 @@ const journeyCards = [
       "Integrated LLMs into a real product pipeline and shipped it to production.",
     ],
   },
+  {
+    imgPath: "/images/exp4.png",
+    logoPath: "/images/logos/philyron_logo.png",
+    title: "SWE Intern @ Philyron — Maritime Maintenance Platform",
+    date: "August 2026 - September 2026",
+    story: "My first forward-deployed role. A real ferry operator was leaving its legacy vendor, and the product was still a prototype. I led the software side end to end, turning it into a production multi-tenant platform, from the cloud architecture down to the app the crew carries on deck.",
+    journey: [
+      "Architected a serverless backend on AWS: a Lambda API inside a private VPC in front of Aurora PostgreSQL, where every merge deploys and migrates on its own.",
+      "Designed schema-per-company multi-tenancy, so each operator's data is walled off by the database itself.",
+      "Built an ETL pipeline with Playwright-based extraction to move years of maintenance history off the legacy system, and shipped a React Native app for ferry crew.",
+    ],
+  },
 ];
 
 // const expLogos = [
